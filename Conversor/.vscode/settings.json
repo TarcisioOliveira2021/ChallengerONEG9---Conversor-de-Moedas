@@ -1,0 +1,11 @@
+{
+    "java.project.sourcePaths": [
+        "lib",
+        "src"
+    ],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "lib/dotenv-java-3.0.0.jar",
+        "lib/gson-2.13.1.jar"
+    ]
+}
